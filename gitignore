@@ -1,0 +1,8 @@
+node_modules
+session
+plugins
+.temp_plugins
+.env
+logs
+temp
+*.log
