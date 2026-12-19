@@ -1,0 +1,16 @@
+{
+  "name": "SNIPER-X",
+  "description": "SNIPER-X full ESM WhatsApp bot",
+  "stack": "heroku-22",
+  "buildpacks": [
+    { "url": "heroku/nodejs" },
+    { "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git" }
+  ],
+  "env": {
+    "OWNER_NUMBER": { "description": "Your number with country code, no +", "required": true },
+    "MONGODB_URL": { "description": "MongoDB Atlas connection string", "required": true },
+    "DB_NAME": { "value": "sniper-x" },
+    "PLUGINS_REPO": { "description": "Optional plugin repo zip(s), comma separated", "required": false },
+    "APP_URL": { "description": "https://YOUR-APP.herokuapp.com (keeps the dyno awake)", "required": false }
+  }
+}
